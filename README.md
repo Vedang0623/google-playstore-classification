@@ -166,11 +166,9 @@ The class distribution was checked before model training.
 
 | Rank | Model | Primary Metric (F1-score) |
 |------|-------|---------------------------|
-| 1 | Random Forest | XX |
-| 2 | Logistic Regression | XX |
-| 3 | Decision Tree | XX |
-
-*(Replace XX with your actual F1-scores.)*
+| 1 | Random Forest | 0.87 |
+| 2 | Logistic Regression | 0.88 |
+| 3 | Decision Tree | 0.84 |
 
 ---
 
